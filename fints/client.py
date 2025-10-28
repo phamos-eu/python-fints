@@ -592,8 +592,12 @@ class FinTS3Client:
                     date_end=end_date,
                     touchdown_point=touchdown,
                     supported_camt_messages=SupportedMessageTypes([
+                        'urn:iso:std:iso:20022:tech:xsd:camt.052.001.02',
                         'urn:iso:std:iso:20022:tech:xsd:camt.052.001.08',
-                        'urn:iso:std:iso:20022:tech:xsd:camt.052.001.02'
+                        'urn:iso:std:iso:20022:tech:xsd:camt.053.001.02',
+                        'urn:iso:std:iso:20022:tech:xsd:camt.053.001.08',
+                        'urn:iso:std:iso:20022:tech:xsd:camt.054.001.02',
+                        'urn:iso:std:iso:20022:tech:xsd:camt.054.001.08'
                     ]),
                 ),
                 FinTS3Client._response_handler_get_transactions_xml,
